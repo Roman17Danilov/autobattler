@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.20)
 project(Autobattler LANGUAGES CXX)
 set(CMAKE_CXX_EXTENSIONS OFF)
-add_executable(autobattler src/main.cpp src/core/Grid.cpp)
+add_executable(autobattler src/main.cpp src/core/Grid.cpp src/ui/ConsoleRenderer.cpp)
 target_compile_features(autobattler PRIVATE cxx_std_20)
 target_compile_options(autobattler PRIVATE -Wall -Wextra -Wpedantic)
 target_include_directories(autobattler PRIVATE src)

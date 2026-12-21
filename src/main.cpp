@@ -1,6 +1,7 @@
 #include <iostream>
 #include "core/Position.hpp"
 #include "core/Grid.hpp"
+#include "ui/ConsoleRenderer.hpp"
 
 int main() {
     Position pos1{0, 0};
@@ -10,14 +11,10 @@ int main() {
 
     Grid grid{8, 8};
 
-    std::cout << grid.occupy(pos1) << "\n";
-    std::cout << grid.occupy(pos2) << "\n";
-    std::cout << grid.occupy(pos1) << "\n";
-    std::cout << grid.occupy(pos4) << "\n";
+    grid.occupy(pos1);
+    grid.occupy(pos2);
+    grid.occupy(pos3);
+    grid.occupy(pos4);
 
-
-    std::cout << grid.isOccupied(pos1) << "\n";
-    std::cout << grid.isOccupied(pos2) << "\n";
-    std::cout << grid.isOccupied(pos3) << "\n";
-    std::cout << grid.isOccupied(pos4) << "\n";
+    drawGrid(grid);
 }
