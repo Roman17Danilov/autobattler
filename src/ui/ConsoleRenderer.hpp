@@ -5,3 +5,5 @@
 void drawGrid(const Grid& grid);
 
 const char* teamName(Team);
+
+void printUnit(const Unit& );

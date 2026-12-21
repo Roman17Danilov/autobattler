@@ -27,3 +27,8 @@ const char* teamName(Team team) {
 
     return "unknown";
 }
+
+void printUnit(const Unit& unit) {
+    std::cout << "Unit info:\n";
+    std::cout << "Id: " << unit.id << " Team: " << teamName(unit.team) << " Hp: " << unit.hp << " Position: " << unit.pos.x << ": " << unit.pos.y << "\n";
+}
