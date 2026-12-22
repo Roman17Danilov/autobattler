@@ -18,4 +18,5 @@ public:
     bool inBounds(const Position& ) const;
     bool isOccupied(const Position& ) const;
     bool occupy(const Position& );
+    bool release(const Position& );
 };

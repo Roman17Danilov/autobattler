@@ -36,3 +36,12 @@ bool Grid::occupy(const Position& pos) {
 
     return false;
 }
+
+bool Grid::release(const Position& pos) {
+    if(!inBounds(pos) || !isOccupied(pos)) {
+        return false;
+    }
+
+    cells[index(pos)] = false;
+    return true;
+}
